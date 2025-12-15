@@ -39,9 +39,9 @@ build-backend = "poetry.core.masonry.api"
 
 [tool.poetry.dependencies]
 python = ">=3.11,<3.14"
-bleak = "=0.22.3"
+bleak = "=2.0.0"
 construct = "^2"
-wrapt = "^1"
+wrapt = "^2"
 requests = "^2"
 protobuf = "^6"
 packaging = "25"
@@ -50,7 +50,7 @@ pexpect = "^4"
 zeroconf = "^0"
 pydantic = "^2"
 opencv-python = { version = "^4", optional = true }
-Pillow = {version= "^11", optional = true}
+Pillow = {version= "^12", optional = true}
 pytz = "*"
 tzlocal = "*"
 tinydb = "^4"
